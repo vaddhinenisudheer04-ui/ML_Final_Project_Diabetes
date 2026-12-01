@@ -1,7 +1,7 @@
 """Reproduce every result with one command:   python run_all.py
 
 Executes the seven milestone notebooks in order, in place (outputs saved in the notebooks).
-Total run time on a 12-core laptop: roughly 15-25 minutes.
+Total run time on a 12-core laptop: about 45 minutes (notebooks 03, 04 and 05 take most of it).
 """
 import sys
 import time

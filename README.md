@@ -55,7 +55,7 @@ ML_Final_Project_Diabetes/
 python -m venv .venv
 .\.venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python run_all.py                  # runs the 7 notebooks in order (~15-25 min on a laptop)
+python run_all.py                  # runs the 7 notebooks in order (~45 min on a 12-core laptop)
 ```
 Or open the notebooks in Jupyter / VS Code and run them in order 01 → 07. Every random operation uses `SEED = 42` (`src/config.py`), all paths are relative to the project root, and the test set (`data/processed/test.csv`, created in notebook 01) is only read in notebook 07.
 
