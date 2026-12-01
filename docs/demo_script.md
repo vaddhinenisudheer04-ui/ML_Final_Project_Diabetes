@@ -22,7 +22,12 @@ Open the repository on GitHub (https://github.com/vaddhinenisudheer04-ui/ML_Fina
 
 **You will see:** `01_scoping_eda.ipynb: done in ~20s`
 
-Open the notebook and show the outputs that were just regenerated:
+Open the notebook in the browser and show the outputs that were just regenerated:
+
+```powershell
+.\.venv\Scripts\python show.py 1
+```
+
 
 | Output | Value |
 |---|---|
@@ -43,6 +48,10 @@ Open the notebook and show the outputs that were just regenerated:
 
 > "This retrains the selected LightGBM on all 202,944 training rows with the hyperparameters and threshold saved in milestone 5 (`models/selected_model.json`), and evaluates once on the held-out test set."
 
+```powershell
+.\.venv\Scripts\python show.py 7
+```
+
 | Test-set output | Value |
 |---|---|
 | Recall (main metric) | **0.807** (95 % CI 0.798–0.816) |
@@ -52,7 +61,9 @@ Open the notebook and show the outputs that were just regenerated:
 | Confusion matrix | TP 5,704 · FP 13,422 · FN 1,365 · TN 30,245 |
 | Fairness: recall by age | 18–44: 0.47 · 45–64: 0.79 · 65+: 0.86 |
 
-While it runs, open `notebooks/05_evaluation_model_selection.ipynb` and show the **final comparison table** (it takes ~20 min to rerun, so show the saved output).
+Then show the **final comparison table** from milestone 5 without re-running it (it takes ~20 min): `.\.venv\Scripts\python show.py 5` and scroll to "7. Final comparison table".
+
+Tip: run every command on its own line, one at a time; pasting two commands onto one line breaks them.
 
 ## Step 4 — The prediction API live (1 min)
 
