@@ -12,3 +12,6 @@ data/processed/*
 
 # trained model binaries (rebuilt by the notebooks)
 models/*.joblib
+
+# HTML copies of the notebooks for viewing (generated with nbconvert)
+reports/html/
