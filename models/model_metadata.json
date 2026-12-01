@@ -1,0 +1,51 @@
+{
+  "model": "LightGBM (tuned)",
+  "threshold": 0.49030853013013165,
+  "precision_floor": 0.3,
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "trained_on_rows": 202944,
+  "test_metrics": {
+    "threshold": 0.49030853013013165,
+    "recall": 0.8069033809591173,
+    "precision": 0.29823277214263305,
+    "f2": 0.6016623771148897,
+    "pr_auc": 0.4198648955630902,
+    "roc_auc": 0.8256513969393029,
+    "flag_rate": 0.37697098707032484,
+    "TP": 5704.0,
+    "FP": 13422.0,
+    "FN": 1365.0,
+    "TN": 30245.0,
+    "cost_per_person": 0.533585619678335,
+    "recall@P30 (curve)": 0.804498514641392
+  },
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "python": "3.13.3"
+  },
+  "created": "2026-12-01",
+  "seed": 42
+}
