@@ -28,6 +28,7 @@ if __name__ == "__main__":
     for name in (sys.argv[1:] or ORDER):
         t0 = time.time()
         nb = nbformat.read(NB_DIR / name, as_version=4)
-        NotebookClient(nb, timeout=3600, kernel_name="python3", resources={"metadata": {"path": str(NB_DIR)}}).execute()
+        NotebookClient(nb, timeout=3600, kernel_name="python3", resources={"metadata": {"path": str(NB_DIR)}},
+                       extra_arguments=["--IPKernelApp.log_level=ERROR"]).execute()  # hide the local-TCP kernel warning
         nbformat.write(nb, NB_DIR / name)
         print(f"{name}: done in {time.time() - t0:.0f}s", flush=True)
