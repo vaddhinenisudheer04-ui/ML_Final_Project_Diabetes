@@ -65,18 +65,18 @@ One entry per milestone: decisions made, problems encountered, open questions. F
 ## Individual contributions (appendix of the report — complete honestly)
 | Stage | Sudheer Vaddhineni | VishnuTeja Kalasikam |
 |---|---|---|
-| M1 scoping & EDA | Business question, metric choice, EDA charts, statistical tests | Data loading and quality checks, train/test split |
+| M1 scoping & EDA | Business question, metric choice, EDA charts, statistical tests; data loading and quality checks, train/test split | |
 | M2 preparation | Missing-data and outlier analysis | Feature engineering, pipeline, leakage check |
-| M3 baseline models | Logistic regression and L1 maths section | LDA, Naive Bayes, SVM and k-NN tuning |
-| M4 ensembles | Decision tree pruning, random forest | LightGBM, HistGradientBoosting, stacking |
+| M3 baseline models | Logistic regression and L1 maths section, SVM and k-NN tuning | LDA, Naive Bayes |
+| M4 ensembles | Decision tree pruning, LightGBM, HistGradientBoosting, stacking | Random forest |
 | M5 evaluation | Threshold and cost-matrix analysis | Hyperparameter search, nested cross-validation |
 | M6 complementary | k-means and GMM segments | PCA, Isolation Forest |
 | M7 interpretation & deployment | Final test, SHAP explanations | Fairness analysis, API, Docker, monitoring plan |
-| Report & slides | Report sections 1–5, slides 1–7 | Report sections 6–10, slides 8–15 |
+| Report & slides | Report sections 1–5, slides 1–7, slides 8–15 | Report sections 6–10 |
 
 ## Declaration of generative-AI use (required by the brief)
 | Tool | Purpose | Where |
 |---|---|---|
-| Claude (Anthropic), via Claude Code | coding assistance: project structure, pipeline/helper code, notebook drafts, API and Dockerfile; drafting of explanatory text | `src/`, `notebooks/`, `api/`, README |
+| Claude (Anthropic), via Claude Code | Help writing and debugging the code, notebooks and API, and drafting and reviewing the report text. All outputs were reviewed, run and checked by the authors. | `src/`, `notebooks/`, `api/`, README, report |
 
 All generated code and text were reviewed, executed and checked by the authors, who remain responsible for every line and every claim and can explain them in the presentation.
