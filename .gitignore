@@ -15,3 +15,6 @@ models/*.joblib
 
 # HTML copies of the notebooks for viewing (generated with nbconvert)
 reports/html/
+
+# temporary lock files that Word/PowerPoint create while a file is open
+~$*
