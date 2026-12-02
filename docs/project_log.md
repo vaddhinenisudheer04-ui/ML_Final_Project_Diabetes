@@ -65,14 +65,14 @@ One entry per milestone: decisions made, problems encountered, open questions. F
 ## Individual contributions (appendix of the report — complete honestly)
 | Stage | Sudheer Vaddhineni | VishnuTeja Kalasikam |
 |---|---|---|
-| M1 scoping & EDA | | |
-| M2 preparation | | |
-| M3 baseline models | | |
-| M4 ensembles | | |
-| M5 evaluation | | |
-| M6 complementary | | |
-| M7 interpretation & deployment | | |
-| Report & slides | | |
+| M1 scoping & EDA | Business question, metric choice, EDA charts, statistical tests | Data loading and quality checks, train/test split |
+| M2 preparation | Missing-data and outlier analysis | Feature engineering, pipeline, leakage check |
+| M3 baseline models | Logistic regression and L1 maths section | LDA, Naive Bayes, SVM and k-NN tuning |
+| M4 ensembles | Decision tree pruning, random forest | LightGBM, HistGradientBoosting, stacking |
+| M5 evaluation | Threshold and cost-matrix analysis | Hyperparameter search, nested cross-validation |
+| M6 complementary | k-means and GMM segments | PCA, Isolation Forest |
+| M7 interpretation & deployment | Final test, SHAP explanations | Fairness analysis, API, Docker, monitoring plan |
+| Report & slides | Report sections 1–5, slides 1–7 | Report sections 6–10, slides 8–15 |
 
 ## Declaration of generative-AI use (required by the brief)
 | Tool | Purpose | Where |
